@@ -291,7 +291,7 @@ Reglas:
 
 | Requisito | Estado |
 |---|---|
-| Crear repositorio en GitHub | Pendiente de publicación |
+| Crear repositorio en GitHub | Repositorio definido: `git@github.com:avonarret22/parcial-2-ap-acn5bv-chavez-cisneros-gimenez-terranova.git` |
 | Nombrarlo según el formato pedido | Pendiente de definición de apellidos |
 | Agregar a cada integrante | Pendiente de miembros finales |
 | Invitar al usuario del docente | Pendiente de acceso / publicación |
@@ -308,6 +308,8 @@ Reglas:
 6. Insertar el enlace en esta sección y versionar el documento.
 
 ### 5.6 Enlace del tablero
+
+**Repositorio GitHub:** `git@github.com:avonarret22/parcial-2-ap-acn5bv-chavez-cisneros-gimenez-terranova.git`
 
 **URL pública del tablero:** `PENDIENTE_DE_PUBLICACION`
 
